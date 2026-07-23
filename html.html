@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="conteúdo">
+        <nav class="navbar">
+            <a href="index.html">Página Inicial</a>
+            <a href="html.html">Sobre HTML</a>
+            <a href="css.html">Sobre CSS</a>
+        </nav>
+
+        <h1 class="titulo">O que é HTML?</h1>
+
+        <h2 class="subtitulo">Introdução ao HTML</h2>
+
+        <p> É uma linguagem de marcação que usa etiquetas chamadas "tags" para definir onde ficam os textos, as imagens
+            e os
+            links de uma página, garantindo que o navegador saiba exatamente como organizar e<br> exibir cada pedaço de
+            conteúdo, sem se preocupar ainda com o visual ou com as cores.</p>
+
+        <h2 class="subtitulo">Tags HTML básicas</h2>
+        <h3>Parágrafo:</h3>
+        <p>O elemento &lt;p&gt; é utilizado para criar parágrafos de texto.</p><br>
+
+        &lt;p&gt;Meu primeiro parágrafo.&lt;/p&gt;
+
+        <h3>Listas:</h3>
+        As listas são usadas para organizar informações em itens.<br>
+        Podem ser ordenadas (com números) ou não ordenadas (com marcadores).<br><br>
+
+        &lt;ul&gt; → Lista não ordenada (marcadores)<br>
+        &lt;ol&gt; → Lista ordenada (números ou letras)<br>
+        &lt;li&gt; → Item da lista<br><br>
+
+        <h4>Exemplo:</h4>
+        <div class="lista">
+            <div class="lista1">
+                <h5>Lista não ordenada:</h5>
+                &lt;ul&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;item 1&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;item 2&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;item 3&lt;/li&gt;<br>
+                &lt;/ul&gt;
+                &lt;ul&gt;<br>
+                <ul>
+                    <li>item 1</li>
+                    <li>item 2</li>
+                    <li>item 3</li>
+                </ul>
+            </div>
+            <div class="lista1">
+                <h5>Lista ordenada:</h5>
+                &lt;ol&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;primeiro&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;segundo&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;terceiro&lt;/li&gt;<br>
+                &lt;/ol&gt;
+                <ol>
+                    <li>primeiro</li>
+                    <li>segundo</li>
+                    <li>terceiro</li>
+                </ol>
+            </div>
+        </div>
+
+        <h3>Tabelas: </h3>
+        <p>As tabelas servem para organizar informações em linhas e colunas.</p><br>
+        &lt;table&gt; → Cria a tabela<br>
+        &lt;tr&gt; → Cria uma linha<br>
+        &lt;th&gt; → Cabeçalho da tabela<br>
+        &lt;td&gt; → Célula da tabela<br><br>
+
+        <h4>Exemplo:</h4>
+        &lt;table&gt;...&lt;/table&gt;<br>
+        &lt;tr&gt;...&lt;/tr&gt;<br>
+        &lt;td&gt;...&lt;/td&gt;<br>
+        &lt;th&gt;...&lt;/th&gt;
+        &lt;table&gt;<br>
+        <br>
+        <table border="1">
+            <tr>
+                <th>Produto</th>
+                <th>Preço</th>
+                <th>Quantidade</th>
+            </tr>
+            <tr>
+                <td>Mouse</td>
+                <td>R$ 80,00</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>Teclado</td>
+                <td>R$ 120,00</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>Monitor</td>
+                <td>R$ 950,00</td>
+                <td>5</td>
+            </tr>
+        </table>
+        <br>
+        <h3>Imagem: </h3>
+        <p>&lt;img src="..." alt="..."&gt;</p>
+        <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Trulli" width="500" height="333">
+        <h3>Link: </h3>
+        <p>&lt;a href="..."&gt;...&lt;/a&gt;</p>
+        <a href="https://www.google.com/?hl=pt_BR&zx=1784808413189">Google</a>
+    </div>
+</body>
+
+</html>
